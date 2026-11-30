@@ -25,7 +25,7 @@ const SNOWLUMA_CONFIG_DIR = process.env.FISH_S2_SNOWLUMA_DIR || 'D:\\fish\\snow\
 const SNOWLUMA_ONEBOT = process.env.FISH_S2_ONEBOT || '';
 const BRIDGE_CONFIG = 'D:\\fish\\qq-bridge\\config.json';
 const PRESET = 'fish-chat';
-const PRESET_VERSION = 'fish-chat:9';
+const PRESET_VERSION = 'fish-chat:10';
 const WORKSPACE = 'D:\\fish\\brain\\bridge-workspace';
 // 聊天会话的工作目录放在用户目录，这样桌面/文档都在可写范围内
 const SESSION_CWD = 'C:\\Users\\Lenovo';
